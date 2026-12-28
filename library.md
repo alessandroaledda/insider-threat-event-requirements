@@ -416,10 +416,10 @@ Whether Finnish administrative practice reads the two as the same moment is not
 settled here.
 
 ### Sejm uchwalił nowelizację ustawy o Krajowym Systemie Cyberbezpieczeństwa {#pl-mc-ksc-nowelizacja}
-Ministerstwo Cyfryzacji · Poland · read 2026-09-03
+Ministerstwo Cyfryzacji · Poland · read 2026-12-28
 https://www.gov.pl/web/cyfryzacja/sejm-uchwalil-nowelizacje-ustawy-o-krajowym-systemie-cyberbezpieczenstwa
 Kind: announcement
-Read: 2026-09-03
+Read: 2026-12-28
 Establishes: That Poland's NIS2 amendment had been passed by the Sejm when this was read, that incident reports are to reach the CSIRT teams through the S46 system, and that the announcement gives no date of entry into force and no deadlines.
 
 Recorded for what it withholds, like the Spanish and Irish entries, and
@@ -527,17 +527,20 @@ month from the incident notification and, where the incident is still running, a
 progress report and a final report one month from its resolution.
 
 ### Cybersécurité : l'ILR présente la nouvelle loi NIS 2 {#lu-communique-nis2}
-Le gouvernement luxembourgeois · Luxembourg · read 2026-09-03
+Le gouvernement luxembourgeois · Luxembourg · read 2026-12-28
 https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html
 Kind: announcement
-Read: 2026-09-03
-Establishes: That Luxembourg's NIS2 law is the law of 5 May 2026, that the Institut Luxembourgeois de Régulation receives incident notifications, and that the preliminary notification is due within twenty-four hours.
+Read: 2026-12-28
+Establishes: That Luxembourg's NIS2 law is the law of 5 May 2026, that the Institut Luxembourgeois de Régulation supervises the entities concerned and takes their registration, and that the preliminary notification is due within twenty-four hours.
 
 A government announcement about the act, not the act.
 
-It gives the law's date, the body that receives notifications, and one interval:
+It gives the law's date, the body that supervises the entities and registers
+them, and one interval:
 the preliminary notification within twenty-four hours. It does not say what the
-twenty-four hours run from, and it does not give the stages after the first.
+twenty-four hours run from, it does not give the stages after the first, and it
+does not say who receives the notification: that is on the Institute's own page
+[ilr-serima].
 
 ### Measures for a High Common Level of Cybersecurity Across the European Union (Malta) Order, 2024, consultation draft {#mt-cybersecurity-order-draft}
 Critical Infrastructure Protection Directorate, Ministry for Home Affairs, Security and Employment · Malta · read 2026-09-03
@@ -555,6 +558,10 @@ standing is a different question: the citation reads *L.N. of 2024* with no
 number, and every page carries the footer *Public Consultation*. Article 1(3)
 leaves commencement to a date the Prime Minister sets by notice, possibly
 different dates for different provisions.
+
+Superseded by the Order as made and its commencement notice [mt-ln-71-2025],
+which the rows now rest on. Not read again on 28 December 2026: the address
+refuses an automated reader.
 
 ### Digitalsikkerhetsforskriften, and the NSM guidance on notification {#no-digitalsikkerhetsforskriften}
 Lovdata and Nasjonal sikkerhetsmyndighet · Norway · read 2026-09-03
@@ -840,21 +847,27 @@ along the same seam as the deadlines, so the twenty-four hour stage has its own
 short form and the later stages a longer one.
 
 ### SERIMA (SEcurity RIsk MAnagement) {#ilr-serima}
-Institut Luxembourgeois de Régulation · Luxembourg · read 3 September 2026
+Institut Luxembourgeois de Régulation · Luxembourg · read 2026-12-28
 https://www.ilr.lu/en/sectors/niss/serima/
 Kind: guidance
-Read: 2026-09-03
-Establishes: That Luxembourg's notifications go through one portal at serima.lu/notification, that the same portal serves NIS2, the GDPR, the electronic communications regime and CER, and that the notification module needs no prior account.
+Read: 2026-12-28
+Establishes: That incidents are reported to the Institute through SERIMA under the NIS 2 law, at serima.lu/notification, that the page calls the platform multi-regulation and multi-regulator and names no regime other than NIS 2, and that the platform is open to those without an account, who can create one on the site.
 
 The Institute's page on the platform through which
 notifications are made.
 
-It settles two things. The same portal takes the notifications owed under NIS2,
-the General Data Protection Regulation, the electronic communications regime and
-CER, and it was built jointly by the Institute, the data protection commission,
-the High Commission for National Protection and the Luxembourg House of
-Cybersecurity. And the notification module requires no prior account: an entity
-without one creates it at the point of reporting.
+It settles two things. Incidents are reported to the Institute through the
+platform's notification module: *«This module enables organisations to report
+their incidents to the ILR in accordance with the legal obligations set out in
+the NIS 2 Law»*. And the platform is open to an entity without an account:
+*«SERIMA is accessible to everyone. It can be used by both registered users and
+those who do not yet have an account»*.
+
+As read on 3 September 2026 the page named four regimes served by the portal
+(NIS2, the General Data Protection Regulation, the electronic communications
+regime and CER) and four bodies that had built it. As read on 28 December 2026
+it calls the platform multi-regulation and multi-regulator and names only the
+NIS 2 law. This record carries what the page says now.
 
 ### Tilkynna öryggisatvik til CERT-IS {#island-is-tilkynna}
 Ísland.is · Iceland · read 3 September 2026
@@ -1096,10 +1109,10 @@ day it was last checked, is the only kind of source that can establish that a
 law does not yet exist.
 
 ### El Consejo de Ministros aprueba el anteproyecto de Ley de Coordinación y Gobernanza de la Ciberseguridad {#dsn-anteproyecto-ciberseguridad}
-Departamento de Seguridad Nacional · Spain · read 2026-09-04
+Departamento de Seguridad Nacional · Spain · read 2026-12-28
 https://www.dsn.gob.es/en/node/24160
 Kind: announcement
-Read: 2026-09-04
+Read: 2026-12-28
 Establishes: That the Council of Ministers approved the draft transposing law on 14 January 2025, and that the draft would make a National Cybersecurity Center the single competent authority. It gives no date for the Cortes and no deadlines.
 
 ### Real Decreto 43/2021, de 26 de enero, por el que se desarrolla el Real Decreto-ley 12/2018 {#es-rd-43-2021}
@@ -1125,18 +1138,18 @@ the one state whose own portals refuse an automated reader, and it establishes
 existence and identity, nothing further.
 
 ### JISKB, Jednotný informačný systém kybernetickej bezpečnosti {#sk-nbu-jiskb}
-Národný bezpečnostný úrad · Slovakia · read 2026-09-05
+Národný bezpečnostný úrad · Slovakia · read 2026-12-28
 https://www.nbu.gov.sk/jednotny-informacny-system-kybernetickej-bezpecnosti/
 Kind: channel
-Read: 2026-09-05
+Read: 2026-12-28
 Establishes: That the Authority's single cybersecurity information system is at jiskb.nbu.gov.sk, that operators of essential services register, report incidents and communicate with the Authority through it, and that the public reports through SK-CERT instead.
 
 ### Provvedimento n. 208 del 26 marzo 2026, notice of removal {#garante-docweb-10235001}
-Garante per la protezione dei dati personali · Italy · read 2026-09-05
+Garante per la protezione dei dati personali · Italy · read 2026-12-28
 https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10235001
 Kind: announcement
-Read: 2026-09-05
-Establishes: That a sanction decision, n. 208 of 26 March 2026, followed the case this record calibrates T5 on, and that the Authority's site states it was temporarily removed under an interim order of the Tribunale di Torino of 13 July 2026. The decision itself is not read.
+Read: 2026-12-28
+Establishes: That a sanction decision, n. 208 of 26 March 2026, followed the case this record calibrates T5 on, and that the Authority's site states it was temporarily removed under an interim order of the Tribunale di Torino of 13 July 2026, which suspended its enforceability, and that the opposition proceedings are pending. The decision itself is not read.
 
 Recorded for what the address says today. A decision that has been taken
 down is a fact about the decision, and the row that rests on the earlier one

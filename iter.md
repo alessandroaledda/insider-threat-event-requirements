@@ -859,10 +859,10 @@ Country: SK
 Name: The Národný bezpečnostný úrad, through the single cybersecurity information system
 URL: https://www.nbu.gov.sk/
 Portal: https://jiskb.nbu.gov.sk
-Channel: The jednotný informačný systém kybernetickej bezpečnosti, named in § 24(3) of the act itself. The Authority's own page describes it: *«JISKB je informačný systém NBÚ, prostredníctvom ktorého prevádzkovatelia základných služieb plnia svoje povinnosti podľa zákona č. 69/2018 Z. z. o kybernetickej bezpečnosti. Slúži na registráciu, hlásenie incidentov, komunikáciu s NBÚ»*. An operator needs an account in it; a member of the public reports through SK-CERT instead
-Checked: 2026-09-05
+Channel: The jednotný informačný systém kybernetickej bezpečnosti, named in § 24(3) of the act itself. The Authority's own page describes it: *«JISKB je informačný systém NBÚ, prostredníctvom ktorého prevádzkovatelia základných služieb plnia svoje povinnosti podľa zákona č. 69/2018 Z. z. o kybernetickej bezpečnosti. Slúži na registráciu, hlásenie incidentov, komunikáciu s NBÚ a prácu s údajmi súvisiacimi s kybernetickou bezpečnosťou»*. An operator needs an account in it; a member of the public reports through SK-CERT instead
+Checked: 2026-12-28
 Source: [sk-zakon-366-2024] [sk-nbu-jiskb]
-Read: 2026-09-05
+Read: 2026-12-28
 
 ### csirt · Slovenia
 Role: csirt
@@ -876,22 +876,22 @@ Read: 2026-09-03
 ### csirt · Luxembourg
 Role: csirt
 Country: LU
-Name: The Institut Luxembourgeois de Régulation, which organizes the regime and receives the notifications
+Name: The Institut Luxembourgeois de Régulation, which supervises the entities and receives the notifications
 URL: https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html
 Portal: https://serima.lu/notification
-Checked: 2026-09-03
-Channel: SERIMA, and it is the only channel in this record that is not only for one instrument. The same portal takes the notifications owed under NIS2, the GDPR, the electronic communications regime and CER, and it was built jointly by the Institute, the Commission nationale pour la protection des données, the Haut-Commissariat à la Protection nationale and the Luxembourg House of Cybersecurity. The notification module is open to everyone: an entity without an account can create one on the spot, which is the opposite of the credential problem in the Netherlands, Croatia and Poland.
+Checked: 2026-12-28
+Channel: SERIMA, the Institute's platform. Its notification module is the one through which organizations report their incidents to the Institute under the NIS 2 law, and the page calls the platform multi-regulation and multi-regulator without naming another regime. It is open to everyone: an entity without an account can create one on the site, which is the opposite of the credential problem in the Netherlands, Croatia and Poland.
 Source: [lu-communique-nis2] [ilr-serima]
-Read: 2026-09-03
+Read: 2026-12-28
 
 ### csirt · Malta
 Role: csirt
 Country: MT
-Name: CSIRTMalta, in the order as drafted
-URL: https://maltacip.gov.mt/wp-content/uploads/2024/09/Measures-for-A-High-Common-Level-of-Cybersecurity-Across-The-European-Union-Malta-Order-2024.pdf
-Channel: Not set by the order, and not established. The Department's own page on CSIRTMalta is behind a firewall that refuses the tool, a browser with an ordinary user agent and a headless browser alike. Addresses for the team circulate in third-party directories; this record does not take a channel from those.
-Source: [mt-cybersecurity-order-draft]
-Read: 2026-09-03
+Name: CSIRTMalta, which the Order as made names as CSIRT
+URL: https://legislation.mt/eli/ln/2026/22/eng/pdf
+Channel: Not set by the Order, and not established. The Department's own page on CSIRTMalta is behind a firewall that refuses the tool, a browser with an ordinary user agent and a headless browser alike. Addresses for the team circulate in third-party directories; this record does not take a channel from those.
+Source: [mt-ln-71-2025]
+Read: 2026-12-28
 
 ### csirt · Norway
 Role: csirt
@@ -1184,7 +1184,7 @@ Name: CSIRT NASK, and the competent sectoral CSIRT for the entity's sector
 URL: https://cert.pl/
 Channel: The amended act owes each stage of a serious-incident notification to the competent sectoral CSIRT. The Ministry's announcement of the bill said reports would reach the CSIRT teams through the S46 system; the provisions read name the system of article 46(1) for the register and for service, and no address is recorded here
 Source: [pl-dz-u-2026-252] [pl-mc-ksc-nowelizacja]
-Read: 2026-09-04
+Read: 2026-12-28
 
 ### csirt · Spain
 Role: csirt
@@ -1523,7 +1523,7 @@ Divergence: None. Sub-article (5) keeps the cascade: the early warning *«within
 Moves: no
 Stage: awareness
 Standing: Read in the made Order and in its commencement notice. The Order's text was read in ENISA's copy of the subsidiary legislation, not on legislation.mt. The Department's page on CSIRTMalta still refuses an automated reader.
-Source: mt-ln-71-2025 [mt-cybersecurity-order-draft]
+Source: [mt-ln-71-2025]
 Read: 2026-10-05
 
 ### NIS2 · Norway
@@ -2236,9 +2236,9 @@ Alert: The bank first learned of an anomalous access on 9 October 2023, through 
 Notified: The definitive article 33 notification reached the Authority on 17 July 2024.
 Held on risk: The controller assessed the breach as not likely to present a high risk and did not communicate it. The Authority disagreed.
 Outcome: Communication to the people concerned ordered under articles 34(4) and 58(2)(e), within twenty days, with the article 34(2) information. A documented account of the steps taken within thirty days. No pecuniary sanction in the operative part.
-Followed by: A sanction decision, provvedimento n. 208 of 26 March 2026. The Authority's site states that it was temporarily removed under an interim order of the Tribunale di Torino of 13 July 2026, and it has not been read here. What the earlier decision established stands on its own reading
+Followed by: A sanction decision, provvedimento n. 208 of 26 March 2026. The Authority's site states that it was temporarily removed under an interim order of the Tribunale di Torino of 13 July 2026, and it has not been read here. The notice adds that the opposition proceedings are pending. What the earlier decision established stands on its own reading
 Source: [garante-659-2024] [garante-docweb-10235001]
-Read: 2026-09-05
+Read: 2026-12-28
 
 This is the case the eighteen worked examples did not contain, and it settles
 for T5 what case 8 could only suggest for T1. Two things carry.

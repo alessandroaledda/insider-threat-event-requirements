@@ -928,9 +928,9 @@
     "Notified": "The definitive article 33 notification reached the Authority on 17 July 2024.",
     "Held on risk": "The controller assessed the breach as not likely to present a high risk and did not communicate it. The Authority disagreed.",
     "Outcome": "Communication to the people concerned ordered under articles 34(4) and 58(2)(e), within twenty days, with the article 34(2) information. A documented account of the steps taken within thirty days. No pecuniary sanction in the operative part.",
-    "Followed by": "A sanction decision, provvedimento n. 208 of 26 March 2026. The Authority's site states that it was temporarily removed under an interim order of the Tribunale di Torino of 13 July 2026, and it has not been read here. What the earlier decision established stands on its own reading",
+    "Followed by": "A sanction decision, provvedimento n. 208 of 26 March 2026. The Authority's site states that it was temporarily removed under an interim order of the Tribunale di Torino of 13 July 2026, and it has not been read here. The notice adds that the opposition proceedings are pending. What the earlier decision established stands on its own reading",
     "Source": "[garante-659-2024] [garante-docweb-10235001]",
-    "Read": "2026-09-05"
+    "Read": "2026-12-28"
    },
    "note": "This is the case the eighteen worked examples did not contain, and it settles for T5 what case 8 could only suggest for T1. Two things carry. **The controller's own view of the risk does not close the question.** Article 34(4) lets the authority require the communication after the fact. An organization that decides the risk is not high has not disposed of the obligation; it has taken a position that may be reversed, and the communication then goes out under order. **The distance between the alert and the notification is the whole subject of this record.** The alert fired on 9 October 2023. The definitive notification is dated 17 July 2024. The decision does not characterize that interval, and this record does not either: what it shows is that the interval exists, that it is measured in months rather than hours, and that nothing in the instruments fixes where inside it awareness fell.",
    "sources": [
@@ -2517,10 +2517,10 @@
     "Name": "The Národný bezpečnostný úrad, through the single cybersecurity information system",
     "URL": "https://www.nbu.gov.sk/",
     "Portal": "https://jiskb.nbu.gov.sk",
-    "Channel": "The jednotný informačný systém kybernetickej bezpečnosti, named in § 24(3) of the act itself. The Authority's own page describes it: *«JISKB je informačný systém NBÚ, prostredníctvom ktorého prevádzkovatelia základných služieb plnia svoje povinnosti podľa zákona č. 69/2018 Z. z. o kybernetickej bezpečnosti. Slúži na registráciu, hlásenie incidentov, komunikáciu s NBÚ»*. An operator needs an account in it; a member of the public reports through SK-CERT instead",
-    "Checked": "2026-09-05",
+    "Channel": "The jednotný informačný systém kybernetickej bezpečnosti, named in § 24(3) of the act itself. The Authority's own page describes it: *«JISKB je informačný systém NBÚ, prostredníctvom ktorého prevádzkovatelia základných služieb plnia svoje povinnosti podľa zákona č. 69/2018 Z. z. o kybernetickej bezpečnosti. Slúži na registráciu, hlásenie incidentov, komunikáciu s NBÚ a prácu s údajmi súvisiacimi s kybernetickou bezpečnosťou»*. An operator needs an account in it; a member of the public reports through SK-CERT instead",
+    "Checked": "2026-12-28",
     "Source": "[sk-zakon-366-2024] [sk-nbu-jiskb]",
-    "Read": "2026-09-05"
+    "Read": "2026-12-28"
    },
    "note": "",
    "sources": [
@@ -2558,13 +2558,13 @@
    "fields": {
     "Role": "csirt",
     "Country": "LU",
-    "Name": "The Institut Luxembourgeois de Régulation, which organizes the regime and receives the notifications",
+    "Name": "The Institut Luxembourgeois de Régulation, which supervises the entities and receives the notifications",
     "URL": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html",
     "Portal": "https://serima.lu/notification",
-    "Checked": "2026-09-03",
-    "Channel": "SERIMA, and it is the only channel in this record that is not only for one instrument. The same portal takes the notifications owed under NIS2, the GDPR, the electronic communications regime and CER, and it was built jointly by the Institute, the Commission nationale pour la protection des données, the Haut-Commissariat à la Protection nationale and the Luxembourg House of Cybersecurity. The notification module is open to everyone: an entity without an account can create one on the spot, which is the opposite of the credential problem in the Netherlands, Croatia and Poland.",
+    "Checked": "2026-12-28",
+    "Channel": "SERIMA, the Institute's platform. Its notification module is the one through which organizations report their incidents to the Institute under the NIS 2 law, and the page calls the platform multi-regulation and multi-regulator without naming another regime. It is open to everyone: an entity without an account can create one on the site, which is the opposite of the credential problem in the Netherlands, Croatia and Poland.",
     "Source": "[lu-communique-nis2] [ilr-serima]",
-    "Read": "2026-09-03"
+    "Read": "2026-12-28"
    },
    "note": "",
    "sources": [
@@ -2581,18 +2581,18 @@
    "fields": {
     "Role": "csirt",
     "Country": "MT",
-    "Name": "CSIRTMalta, in the order as drafted",
-    "URL": "https://maltacip.gov.mt/wp-content/uploads/2024/09/Measures-for-A-High-Common-Level-of-Cybersecurity-Across-The-European-Union-Malta-Order-2024.pdf",
-    "Channel": "Not set by the order, and not established. The Department's own page on CSIRTMalta is behind a firewall that refuses the tool, a browser with an ordinary user agent and a headless browser alike. Addresses for the team circulate in third-party directories; this record does not take a channel from those.",
-    "Source": "[mt-cybersecurity-order-draft]",
-    "Read": "2026-09-03"
+    "Name": "CSIRTMalta, which the Order as made names as CSIRT",
+    "URL": "https://legislation.mt/eli/ln/2026/22/eng/pdf",
+    "Channel": "Not set by the Order, and not established. The Department's own page on CSIRTMalta is behind a firewall that refuses the tool, a browser with an ordinary user agent and a headless browser alike. Addresses for the team circulate in third-party directories; this record does not take a channel from those.",
+    "Source": "[mt-ln-71-2025]",
+    "Read": "2026-12-28"
    },
    "note": "",
    "sources": [
-    "mt-cybersecurity-order-draft"
+    "mt-ln-71-2025"
    ],
    "read": true,
-   "evidence": "provisional",
+   "evidence": "binding",
    "layer": "procedure"
   },
   {
@@ -3312,7 +3312,7 @@
     "URL": "https://cert.pl/",
     "Channel": "The amended act owes each stage of a serious-incident notification to the competent sectoral CSIRT. The Ministry's announcement of the bill said reports would reach the CSIRT teams through the S46 system; the provisions read name the system of article 46(1) for the register and for service, and no address is recorded here",
     "Source": "[pl-dz-u-2026-252] [pl-mc-ksc-nowelizacja]",
-    "Read": "2026-09-04"
+    "Read": "2026-12-28"
    },
    "note": "",
    "sources": [
@@ -3965,15 +3965,15 @@
     "Moves": "no",
     "Stage": "awareness",
     "Standing": "Read in the made Order and in its commencement notice. The Order's text was read in ENISA's copy of the subsidiary legislation, not on legislation.mt. The Department's page on CSIRTMalta still refuses an automated reader.",
-    "Source": "mt-ln-71-2025 [mt-cybersecurity-order-draft]",
+    "Source": "[mt-ln-71-2025]",
     "Read": "2026-10-05"
    },
    "note": "",
    "sources": [
-    "mt-cybersecurity-order-draft"
+    "mt-ln-71-2025"
    ],
    "read": true,
-   "evidence": "provisional",
+   "evidence": "binding",
    "layer": "implementation"
   },
   {
@@ -4395,8 +4395,8 @@
  ],
  "version": {
   "schema": "1.0",
-  "record": "2026-10-15",
-  "source_commit": "79fb0021519e8a56f1abc442ee6a47ce8275e32d"
+  "record": "2026-12-28",
+  "source_commit": "d0e398c89d23daa7b5e62af412668e3920544e3a"
  },
  "sources": {
   "gdpr": {
@@ -4628,10 +4628,10 @@
    "title": "Sejm uchwalił nowelizację ustawy o Krajowym Systemie Cyberbezpieczeństwa",
    "id": "pl-mc-ksc-nowelizacja",
    "url": "https://www.gov.pl/web/cyfryzacja/sejm-uchwalil-nowelizacje-ustawy-o-krajowym-systemie-cyberbezpieczenstwa",
-   "issuer": "Ministerstwo Cyfryzacji · Poland · read 2026-09-03",
+   "issuer": "Ministerstwo Cyfryzacji · Poland · read 2026-12-28",
    "establishes": "That Poland's NIS2 amendment had been passed by the Sejm when this was read, that incident reports are to reach the CSIRT teams through the S46 system, and that the announcement gives no date of entry into force and no deadlines.",
    "kind": "announcement",
-   "read": "2026-09-03"
+   "read": "2026-12-28"
   },
   "ro-oug-155-2024": {
    "title": "Ordonanța de urgență nr. 155/2024",
@@ -4691,10 +4691,10 @@
    "title": "Cybersécurité : l'ILR présente la nouvelle loi NIS 2",
    "id": "lu-communique-nis2",
    "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html",
-   "issuer": "Le gouvernement luxembourgeois · Luxembourg · read 2026-09-03",
-   "establishes": "That Luxembourg's NIS2 law is the law of 5 May 2026, that the Institut Luxembourgeois de Régulation receives incident notifications, and that the preliminary notification is due within twenty-four hours.",
+   "issuer": "Le gouvernement luxembourgeois · Luxembourg · read 2026-12-28",
+   "establishes": "That Luxembourg's NIS2 law is the law of 5 May 2026, that the Institut Luxembourgeois de Régulation supervises the entities concerned and takes their registration, and that the preliminary notification is due within twenty-four hours.",
    "kind": "announcement",
-   "read": "2026-09-03"
+   "read": "2026-12-28"
   },
   "mt-cybersecurity-order-draft": {
    "title": "Measures for a High Common Level of Cybersecurity Across the European Union (Malta) Order, 2024, consultation draft",
@@ -4889,10 +4889,10 @@
    "title": "SERIMA (SEcurity RIsk MAnagement)",
    "id": "ilr-serima",
    "url": "https://www.ilr.lu/en/sectors/niss/serima/",
-   "issuer": "Institut Luxembourgeois de Régulation · Luxembourg · read 3 September 2026",
-   "establishes": "That Luxembourg's notifications go through one portal at serima.lu/notification, that the same portal serves NIS2, the GDPR, the electronic communications regime and CER, and that the notification module needs no prior account.",
+   "issuer": "Institut Luxembourgeois de Régulation · Luxembourg · read 2026-12-28",
+   "establishes": "That incidents are reported to the Institute through SERIMA under the NIS 2 law, at serima.lu/notification, that the page calls the platform multi-regulation and multi-regulator and names no regime other than NIS 2, and that the platform is open to those without an account, who can create one on the site.",
    "kind": "guidance",
-   "read": "2026-09-03"
+   "read": "2026-12-28"
   },
   "island-is-tilkynna": {
    "title": "Tilkynna öryggisatvik til CERT-IS",
@@ -5078,10 +5078,10 @@
    "title": "El Consejo de Ministros aprueba el anteproyecto de Ley de Coordinación y Gobernanza de la Ciberseguridad",
    "id": "dsn-anteproyecto-ciberseguridad",
    "url": "https://www.dsn.gob.es/en/node/24160",
-   "issuer": "Departamento de Seguridad Nacional · Spain · read 2026-09-04",
+   "issuer": "Departamento de Seguridad Nacional · Spain · read 2026-12-28",
    "establishes": "That the Council of Ministers approved the draft transposing law on 14 January 2025, and that the draft would make a National Cybersecurity Center the single competent authority. It gives no date for the Cortes and no deadlines.",
    "kind": "announcement",
-   "read": "2026-09-04"
+   "read": "2026-12-28"
   },
   "es-rd-43-2021": {
    "title": "Real Decreto 43/2021, de 26 de enero, por el que se desarrolla el Real Decreto-ley 12/2018",
@@ -5105,19 +5105,19 @@
    "title": "JISKB, Jednotný informačný systém kybernetickej bezpečnosti",
    "id": "sk-nbu-jiskb",
    "url": "https://www.nbu.gov.sk/jednotny-informacny-system-kybernetickej-bezpecnosti/",
-   "issuer": "Národný bezpečnostný úrad · Slovakia · read 2026-09-05",
+   "issuer": "Národný bezpečnostný úrad · Slovakia · read 2026-12-28",
    "establishes": "That the Authority's single cybersecurity information system is at jiskb.nbu.gov.sk, that operators of essential services register, report incidents and communicate with the Authority through it, and that the public reports through SK-CERT instead.",
    "kind": "channel",
-   "read": "2026-09-05"
+   "read": "2026-12-28"
   },
   "garante-docweb-10235001": {
    "title": "Provvedimento n. 208 del 26 marzo 2026, notice of removal",
    "id": "garante-docweb-10235001",
    "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10235001",
-   "issuer": "Garante per la protezione dei dati personali · Italy · read 2026-09-05",
-   "establishes": "That a sanction decision, n. 208 of 26 March 2026, followed the case this record calibrates T5 on, and that the Authority's site states it was temporarily removed under an interim order of the Tribunale di Torino of 13 July 2026. The decision itself is not read.",
+   "issuer": "Garante per la protezione dei dati personali · Italy · read 2026-12-28",
+   "establishes": "That a sanction decision, n. 208 of 26 March 2026, followed the case this record calibrates T5 on, and that the Authority's site states it was temporarily removed under an interim order of the Tribunale di Torino of 13 July 2026, which suspended its enforceability, and that the opposition proceedings are pending. The decision itself is not read.",
    "kind": "announcement",
-   "read": "2026-09-05"
+   "read": "2026-12-28"
   },
   "uk-gdpr-art-33": {
    "title": "UK GDPR, article 33, as retained",

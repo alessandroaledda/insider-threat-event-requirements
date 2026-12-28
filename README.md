@@ -44,7 +44,7 @@ compliance.
 | Reporting addresses recorded | 15 of 32 |
 | Decided cases | 3 |
 | Sources read | 85 |
-| Last reading | 2026-10-15 |
+| Last reading | 2026-12-28 |
 
 ## What is here
 
@@ -56,13 +56,13 @@ compliance.
 | `SCHEMA.md` | what every key and field of the data file means, and the rules the build applies |
 | `RULES.md` | how the record is kept, and the error behind each rule |
 
-The site at <https://alessandroaledda.com/iter/> is built from these files by
+The site at <https://innerscope.eu/iter/> is built from these files by
 the site's own build, and this repository is where they are published. The
 pages that used to be served here, at intrasecurity.eu, forward there.
 
 ## The rules the record is kept by
 
-The method both records are kept by is written once, at <https://alessandroaledda.com/method/>.
+The method both records are kept by is written once, at <https://innerscope.eu/method/>.
 
 - Nothing enters that has not been read. A row whose source has not been
   opened at its own address says so.
